@@ -1,50 +1,136 @@
-ZAFFINA COFFEE SALES ANALYSIS — PRACTICE DATASET
-=================================================
+# Zaffina Coffee Sales Analysis Dashboard
 
-Business: Zaffina (fictional café brand)
-Currency: INR (₹)
-Period: 1 Jan 2025 – 31 Dec 2025
+An interactive **Power BI dashboard** designed to analyse sales performance, product trends, customer segments, and store performance for Zaffina, a fictional coffee shop business.
 
-FILES
------
-Orders.csv
-  One row per order. Exactly 1,000 orders.
-  Primary key: Order_ID
-  Foreign keys: Store_ID -> Stores.csv; Customer_ID -> Customers.csv
+## Project Overview
 
-Order_Details.csv
-  One row per product line within an order (multiple rows per order).
-  Composite key: Order_ID + Line_ID
-  Foreign keys: Order_ID -> Orders.csv; Product_ID -> Products.csv
+The objective of this project is to transform raw sales data into meaningful business insights using Microsoft Power BI.
 
-Products.csv
-  Product catalogue with category, selling price, and unit cost.
-  Primary key: Product_ID
+The dashboard provides an overview of business performance and allows users to explore revenue trends, product performance, customer distribution, and branch-level sales through interactive visualizations and slicers.
 
-Stores.csv
-  Three fictional Zaffina branches in Bhubaneswar.
-  Primary key: Store_ID
+**Project Type:** Data Analytics / Business Intelligence  
+**Tool:** Microsoft Power BI  
+**Currency:** Indian Rupee (INR)  
+**Analysis Period:** January – December 2025  
+**Dataset:** Synthetic practice dataset
 
-Customers.csv
-  Fictional customer dimension table.
-  Primary key: Customer_ID
+## Dashboard Preview
 
-POWER BI RELATIONSHIPS
-----------------------
-Orders[Order_ID] 1 -> * Order_Details[Order_ID]
-Products[Product_ID] 1 -> * Order_Details[Product_ID]
-Stores[Store_ID] 1 -> * Orders[Store_ID]
-Customers[Customer_ID] 1 -> * Orders[Customer_ID]
+The report contains four analytical pages:
 
-NOTES / ASSUMPTIONS
--------------------
-- All names, transactions, and branches are synthetic; no real customer data.
-- Orders include a small number of Cancelled transactions. Exclude cancelled
-  orders from revenue/profit measures.
-- Tax is a simplified 5% practice assumption, not a statement of actual GST
-  treatment for café products.
-- Gross_Sales_INR is before discount; Net_Sales_INR is after discount and
-  before tax; Total_Amount_INR includes the simplified tax.
-- In Order_Details, Line_Net_Sales_INR is after discount and before tax.
-- Estimated product cost is provided so you can calculate gross profit.
-- This is a learning dataset, not audited business data.
+### 1. Executive Overview
+- Total Revenue
+- Total Orders
+- Gross Profit
+- Profit Margin
+- Average Order Value
+- Monthly Revenue Trend
+- Payment Method Distribution
+
+### 2. Sales Intelligence
+- Month-over-Month Revenue Growth
+- Monthly Orders by Payment Method
+- Monthly sales performance analysis
+
+### 3. Product Performance
+- Revenue by Product Category
+- Top 10 Products by Revenue
+- Product-level performance comparison
+
+### 4. Customer & Store Insights
+- Revenue by Store
+- Customer Segment Distribution
+- Branch-level performance comparison
+
+> Add your dashboard screenshots in the `IMG` folder and embed them here using their exact filenames.
+
+## Tools & Technologies
+
+- Microsoft Power BI
+- DAX (Data Analysis Expressions)
+- Power Query
+- Data Modelling
+- Data Cleaning and Transformation
+- Data Visualization
+
+## Dataset Structure
+
+The project uses five related datasets:
+
+| Dataset | Description |
+|---|---|
+| Orders | Order-level transaction information |
+| Order_Details | Product-level order details |
+| Products | Product catalogue and cost information |
+| Stores | Store and branch information |
+| Customers | Customer information and segments |
+
+The dataset contains 1,000 orders and covers a fictional coffee business operating across three branches.
+
+## Data Model
+
+The Power BI model uses relationships between the five tables:
+
+- Orders → Order_Details
+- Products → Order_Details
+- Stores → Orders
+- Customers → Orders
+- Date_Table → Orders
+
+A dedicated date table was created to support time-based analysis.
+
+## Key Business Metrics
+
+Some of the key measures developed using DAX include:
+
+- Total Revenue
+- Total Orders
+- Average Order Value (AOV)
+- Gross Profit
+- Profit Margin
+- Total Items Sold
+- Unique Customers
+- Revenue per Customer
+- Previous Month Revenue
+- Month-over-Month Revenue Growth
+- Cancellation Rate
+- Discount Rate
+
+## Interactive Features
+
+- Date slicer
+- Store selection slicer
+- Synchronized filters across report pages
+- Page navigation
+- Interactive charts and cross-filtering
+
+## How to Explore the Project
+
+1. Open the `PowerBI` folder.
+2. Download the `.pbix` report file.
+3. Open it using Microsoft Power BI Desktop.
+4. Explore the four dashboard pages.
+5. Use the date and store slicers to interact with the report.
+
+## What I Learned
+
+Through this project, I gained practical experience in:
+
+- Building a relational data model.
+- Creating calculated measures using DAX.
+- Working with date tables and time intelligence.
+- Analysing business performance through KPIs.
+- Designing interactive dashboards.
+- Selecting appropriate visualizations for business questions.
+- Presenting data in a clear and structured manner.
+
+## Disclaimer
+
+Zaffina is a fictional coffee shop business. All customer records, transactions, products, and store information are synthetic and were created for educational and portfolio development purposes.
+
+This project is not based on real business transactions or audited financial data.
+
+---
+
+**Created by Omkar Tripathy**  
+BCA Student | Aspiring Data Analyst
