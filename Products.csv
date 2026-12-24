@@ -1,0 +1,25 @@
+Product_ID,Product_Name,Category,Unit_Price_INR,Unit_Cost_INR
+ESP001,Classic Espresso,Coffee,95,28
+ESP002,Double Espresso,Coffee,130,38
+AME003,Americano,Coffee,140,42
+LAT004,Classic Latte,Coffee,180,58
+LAT005,Vanilla Latte,Coffee,210,68
+LAT006,Caramel Latte,Coffee,220,72
+CAP007,Cappuccino,Coffee,175,55
+MOcha08,Belgian Mocha,Coffee,230,82
+COLD09,Cold Coffee,Cold Drinks,190,65
+FRA010,Coffee Frappe,Cold Drinks,240,88
+TEA011,Masala Chai,Tea,70,18
+TEA012,Green Tea,Tea,100,28
+TEA013,Iced Peach Tea,Tea,150,48
+CHO014,Hot Chocolate,Hot Drinks,190,66
+BAK015,Butter Croissant,Bakery,120,48
+BAK016,Chocolate Muffin,Bakery,110,42
+BAK017,Blueberry Cheesecake,Desserts,220,95
+BAK018,Chocolate Brownie,Desserts,150,58
+SAN019,Grilled Veg Sandwich,Food,190,78
+SAN020,Paneer Tikka Sandwich,Food,230,98
+WRP021,Peri Peri Paneer Wrap,Food,250,108
+PIZ022,Margherita Mini Pizza,Food,260,112
+COM023,Latte + Croissant Combo,Combos,260,105
+COM024,Coffee + Brownie Combo,Combos,275,110

@@ -1,0 +1,351 @@
+Customer_ID,Customer_Name,Customer_Segment,Age_Group
+CUST0001,Maya Das,Student,35-44
+CUST0002,Rahul Reddy,Working Professional,18-24
+CUST0003,Kunal Nayak,Other,18-24
+CUST0004,Tanvi Sahu,Student,18-24
+CUST0005,Rohan Reddy,Working Professional,55+
+CUST0006,Vivaan Sharma,Other,25-34
+CUST0007,Nisha Behera,Other,45-54
+CUST0008,Rahul Jena,Other,35-44
+CUST0009,Aarav Gupta,Working Professional,45-54
+CUST0010,Diya Mohanty,Working Professional,25-34
+CUST0011,Diya Das,Student,45-54
+CUST0012,Priya Singh,Business Owner,55+
+CUST0013,Kavya Gupta,Student,45-54
+CUST0014,Neel Das,Homemaker,18-24
+CUST0015,Neel Mohanty,Other,35-44
+CUST0016,Tanvi Reddy,Student,18-24
+CUST0017,Kunal Reddy,Business Owner,18-24
+CUST0018,Rahul Pradhan,Student,45-54
+CUST0019,Kavya Jena,Business Owner,25-34
+CUST0020,Sahil Singh,Working Professional,35-44
+CUST0021,Nisha Roy,Student,55+
+CUST0022,Maya Patnaik,Other,25-34
+CUST0023,Aditya Jena,Homemaker,35-44
+CUST0024,Maya Nayak,Other,25-34
+CUST0025,Kunal Singh,Student,25-34
+CUST0026,Ananya Gupta,Business Owner,45-54
+CUST0027,Kavya Das,Working Professional,55+
+CUST0028,Nisha Singh,Working Professional,45-54
+CUST0029,Meera Roy,Homemaker,25-34
+CUST0030,Kavya Patnaik,Working Professional,55+
+CUST0031,Neel Mohanty,Other,45-54
+CUST0032,Tanvi Sahu,Business Owner,25-34
+CUST0033,Ishita Mishra,Homemaker,18-24
+CUST0034,Ananya Pradhan,Student,25-34
+CUST0035,Maya Patnaik,Homemaker,55+
+CUST0036,Rohan Sahu,Homemaker,55+
+CUST0037,Riya Mishra,Business Owner,55+
+CUST0038,Aarav Behera,Student,55+
+CUST0039,Kavya Gupta,Business Owner,18-24
+CUST0040,Arjun Sahu,Working Professional,45-54
+CUST0041,Aarav Nayak,Business Owner,55+
+CUST0042,Aditya Mishra,Student,35-44
+CUST0043,Maya Mishra,Other,25-34
+CUST0044,Ishita Singh,Working Professional,55+
+CUST0045,Aditi Roy,Student,55+
+CUST0046,Diya Jena,Student,18-24
+CUST0047,Sahil Roy,Business Owner,25-34
+CUST0048,Ananya Reddy,Other,18-24
+CUST0049,Rohan Nayak,Homemaker,18-24
+CUST0050,Neel Gupta,Working Professional,25-34
+CUST0051,Kunal Jena,Other,25-34
+CUST0052,Kavya Mishra,Other,45-54
+CUST0053,Sneha Roy,Other,25-34
+CUST0054,Nisha Mohanty,Homemaker,35-44
+CUST0055,Riya Roy,Other,45-54
+CUST0056,Priya Reddy,Working Professional,18-24
+CUST0057,Diya Sharma,Other,55+
+CUST0058,Rahul Rao,Working Professional,18-24
+CUST0059,Rohan Nayak,Student,25-34
+CUST0060,Rohan Roy,Student,35-44
+CUST0061,Rohan Mishra,Working Professional,35-44
+CUST0062,Kunal Jena,Working Professional,55+
+CUST0063,Ishita Nayak,Other,55+
+CUST0064,Dev Reddy,Homemaker,45-54
+CUST0065,Sneha Das,Student,45-54
+CUST0066,Sahil Sahu,Homemaker,45-54
+CUST0067,Aman Sharma,Student,18-24
+CUST0068,Meera Nayak,Business Owner,18-24
+CUST0069,Rahul Reddy,Working Professional,55+
+CUST0070,Riya Patnaik,Homemaker,25-34
+CUST0071,Kavya Jena,Working Professional,18-24
+CUST0072,Riya Gupta,Other,18-24
+CUST0073,Ananya Behera,Other,18-24
+CUST0074,Rohan Roy,Working Professional,25-34
+CUST0075,Kabir Jena,Homemaker,25-34
+CUST0076,Meera Roy,Student,25-34
+CUST0077,Meera Sharma,Homemaker,35-44
+CUST0078,Riya Mohanty,Homemaker,55+
+CUST0079,Kunal Nayak,Homemaker,25-34
+CUST0080,Sneha Mohanty,Working Professional,18-24
+CUST0081,Tanvi Nayak,Other,18-24
+CUST0082,Aman Singh,Student,18-24
+CUST0083,Tanvi Jena,Other,55+
+CUST0084,Aditya Sharma,Other,18-24
+CUST0085,Aditya Das,Other,18-24
+CUST0086,Kunal Pradhan,Working Professional,45-54
+CUST0087,Priya Roy,Other,25-34
+CUST0088,Tanvi Rao,Student,55+
+CUST0089,Rohan Sahu,Other,55+
+CUST0090,Aditi Singh,Business Owner,25-34
+CUST0091,Kunal Nayak,Business Owner,25-34
+CUST0092,Kavya Sahu,Working Professional,35-44
+CUST0093,Riya Singh,Student,18-24
+CUST0094,Riya Rao,Other,18-24
+CUST0095,Rohan Mishra,Working Professional,55+
+CUST0096,Kavya Patnaik,Business Owner,18-24
+CUST0097,Rahul Singh,Business Owner,25-34
+CUST0098,Riya Pradhan,Other,35-44
+CUST0099,Vivaan Gupta,Other,18-24
+CUST0100,Kunal Pradhan,Other,35-44
+CUST0101,Kunal Das,Working Professional,35-44
+CUST0102,Priya Roy,Student,55+
+CUST0103,Ishita Mohanty,Business Owner,55+
+CUST0104,Sneha Nayak,Business Owner,25-34
+CUST0105,Kunal Behera,Business Owner,55+
+CUST0106,Dev Mohanty,Student,18-24
+CUST0107,Maya Sahu,Business Owner,18-24
+CUST0108,Aarav Singh,Working Professional,35-44
+CUST0109,Aditya Nayak,Homemaker,55+
+CUST0110,Nisha Sahu,Other,18-24
+CUST0111,Priya Das,Working Professional,55+
+CUST0112,Ananya Pradhan,Business Owner,55+
+CUST0113,Neel Patnaik,Homemaker,25-34
+CUST0114,Ananya Mohanty,Business Owner,18-24
+CUST0115,Sahil Reddy,Working Professional,18-24
+CUST0116,Sahil Gupta,Other,45-54
+CUST0117,Vivaan Nayak,Working Professional,25-34
+CUST0118,Aditya Gupta,Working Professional,45-54
+CUST0119,Aarav Patnaik,Business Owner,45-54
+CUST0120,Kunal Pradhan,Working Professional,35-44
+CUST0121,Aditya Gupta,Student,45-54
+CUST0122,Ananya Pradhan,Homemaker,25-34
+CUST0123,Sneha Pradhan,Homemaker,35-44
+CUST0124,Arjun Pradhan,Working Professional,25-34
+CUST0125,Aarav Behera,Working Professional,45-54
+CUST0126,Diya Mohanty,Student,35-44
+CUST0127,Sahil Behera,Other,45-54
+CUST0128,Kunal Pradhan,Other,35-44
+CUST0129,Aarav Das,Business Owner,25-34
+CUST0130,Tanvi Mohanty,Student,18-24
+CUST0131,Vivaan Sahu,Business Owner,35-44
+CUST0132,Kabir Rao,Other,18-24
+CUST0133,Meera Roy,Other,25-34
+CUST0134,Kavya Sharma,Homemaker,18-24
+CUST0135,Aditi Roy,Other,25-34
+CUST0136,Sahil Sahu,Student,35-44
+CUST0137,Vivaan Singh,Student,35-44
+CUST0138,Aditi Mohanty,Homemaker,35-44
+CUST0139,Meera Nayak,Business Owner,55+
+CUST0140,Ishita Reddy,Homemaker,45-54
+CUST0141,Kunal Nayak,Working Professional,55+
+CUST0142,Tanvi Mohanty,Homemaker,55+
+CUST0143,Aarav Mohanty,Business Owner,25-34
+CUST0144,Kabir Gupta,Other,55+
+CUST0145,Maya Singh,Homemaker,45-54
+CUST0146,Riya Behera,Working Professional,55+
+CUST0147,Dev Gupta,Working Professional,18-24
+CUST0148,Arjun Mishra,Other,35-44
+CUST0149,Rohan Pradhan,Working Professional,35-44
+CUST0150,Rahul Gupta,Working Professional,25-34
+CUST0151,Aarav Sharma,Working Professional,45-54
+CUST0152,Vivaan Pradhan,Student,45-54
+CUST0153,Kabir Roy,Other,25-34
+CUST0154,Nisha Nayak,Homemaker,45-54
+CUST0155,Meera Reddy,Working Professional,18-24
+CUST0156,Priya Gupta,Homemaker,25-34
+CUST0157,Aditya Gupta,Other,45-54
+CUST0158,Ananya Mishra,Working Professional,18-24
+CUST0159,Riya Patnaik,Homemaker,55+
+CUST0160,Neel Rao,Business Owner,45-54
+CUST0161,Vivaan Pradhan,Other,45-54
+CUST0162,Neel Jena,Working Professional,45-54
+CUST0163,Riya Mohanty,Working Professional,35-44
+CUST0164,Aditi Jena,Working Professional,35-44
+CUST0165,Riya Das,Business Owner,25-34
+CUST0166,Kavya Singh,Business Owner,55+
+CUST0167,Rohan Patnaik,Working Professional,25-34
+CUST0168,Meera Nayak,Working Professional,25-34
+CUST0169,Rohan Sahu,Homemaker,35-44
+CUST0170,Neel Jena,Homemaker,18-24
+CUST0171,Sneha Pradhan,Homemaker,45-54
+CUST0172,Tanvi Nayak,Student,55+
+CUST0173,Meera Jena,Student,35-44
+CUST0174,Arjun Gupta,Homemaker,45-54
+CUST0175,Neel Nayak,Other,55+
+CUST0176,Rahul Jena,Working Professional,35-44
+CUST0177,Kabir Jena,Student,45-54
+CUST0178,Diya Behera,Homemaker,25-34
+CUST0179,Riya Roy,Working Professional,55+
+CUST0180,Neel Sharma,Homemaker,55+
+CUST0181,Tanvi Behera,Student,18-24
+CUST0182,Maya Sahu,Working Professional,45-54
+CUST0183,Aditya Sharma,Business Owner,45-54
+CUST0184,Diya Reddy,Homemaker,35-44
+CUST0185,Diya Gupta,Homemaker,35-44
+CUST0186,Kabir Mohanty,Student,45-54
+CUST0187,Aarav Nayak,Other,18-24
+CUST0188,Sahil Reddy,Student,18-24
+CUST0189,Aarav Reddy,Working Professional,18-24
+CUST0190,Vivaan Patnaik,Working Professional,25-34
+CUST0191,Dev Behera,Student,55+
+CUST0192,Sneha Jena,Business Owner,35-44
+CUST0193,Aditya Rao,Other,18-24
+CUST0194,Aditya Mohanty,Student,55+
+CUST0195,Aarav Roy,Business Owner,55+
+CUST0196,Kunal Roy,Homemaker,45-54
+CUST0197,Nisha Reddy,Student,55+
+CUST0198,Nisha Pradhan,Working Professional,18-24
+CUST0199,Nisha Gupta,Business Owner,55+
+CUST0200,Priya Gupta,Other,18-24
+CUST0201,Sahil Mishra,Homemaker,35-44
+CUST0202,Rohan Mishra,Business Owner,18-24
+CUST0203,Kabir Pradhan,Homemaker,18-24
+CUST0204,Kabir Singh,Homemaker,25-34
+CUST0205,Kabir Patnaik,Other,35-44
+CUST0206,Vivaan Gupta,Other,45-54
+CUST0207,Riya Sahu,Other,35-44
+CUST0208,Diya Pradhan,Working Professional,18-24
+CUST0209,Kavya Roy,Homemaker,25-34
+CUST0210,Riya Rao,Other,45-54
+CUST0211,Diya Sharma,Homemaker,35-44
+CUST0212,Aditya Jena,Working Professional,35-44
+CUST0213,Kavya Singh,Business Owner,55+
+CUST0214,Nisha Roy,Business Owner,55+
+CUST0215,Aarav Mishra,Working Professional,18-24
+CUST0216,Rahul Nayak,Homemaker,45-54
+CUST0217,Neel Gupta,Working Professional,45-54
+CUST0218,Maya Nayak,Homemaker,45-54
+CUST0219,Aarav Das,Business Owner,25-34
+CUST0220,Meera Nayak,Working Professional,35-44
+CUST0221,Kunal Rao,Business Owner,45-54
+CUST0222,Neel Mishra,Business Owner,45-54
+CUST0223,Aman Mishra,Business Owner,35-44
+CUST0224,Nisha Jena,Business Owner,35-44
+CUST0225,Kavya Reddy,Student,25-34
+CUST0226,Diya Das,Other,25-34
+CUST0227,Sneha Reddy,Homemaker,35-44
+CUST0228,Aman Rao,Other,55+
+CUST0229,Arjun Das,Working Professional,35-44
+CUST0230,Rahul Singh,Working Professional,35-44
+CUST0231,Aarav Nayak,Other,25-34
+CUST0232,Kavya Sharma,Student,55+
+CUST0233,Arjun Nayak,Working Professional,45-54
+CUST0234,Priya Pradhan,Student,55+
+CUST0235,Arjun Jena,Homemaker,45-54
+CUST0236,Diya Patnaik,Student,35-44
+CUST0237,Dev Das,Student,45-54
+CUST0238,Dev Das,Other,18-24
+CUST0239,Ishita Patnaik,Other,35-44
+CUST0240,Rohan Reddy,Student,55+
+CUST0241,Kabir Rao,Other,55+
+CUST0242,Rahul Gupta,Other,45-54
+CUST0243,Riya Roy,Homemaker,35-44
+CUST0244,Tanvi Sahu,Business Owner,55+
+CUST0245,Vivaan Sharma,Other,18-24
+CUST0246,Sneha Behera,Working Professional,35-44
+CUST0247,Kunal Das,Working Professional,25-34
+CUST0248,Aditya Mishra,Student,25-34
+CUST0249,Aarav Sahu,Homemaker,55+
+CUST0250,Dev Mohanty,Student,25-34
+CUST0251,Arjun Nayak,Business Owner,45-54
+CUST0252,Rohan Behera,Working Professional,35-44
+CUST0253,Maya Rao,Working Professional,45-54
+CUST0254,Priya Mishra,Working Professional,25-34
+CUST0255,Kavya Pradhan,Working Professional,18-24
+CUST0256,Ananya Patnaik,Business Owner,55+
+CUST0257,Aman Pradhan,Other,35-44
+CUST0258,Riya Das,Homemaker,35-44
+CUST0259,Nisha Sahu,Business Owner,55+
+CUST0260,Neel Jena,Homemaker,18-24
+CUST0261,Vivaan Sharma,Homemaker,35-44
+CUST0262,Vivaan Mohanty,Student,18-24
+CUST0263,Rahul Behera,Other,55+
+CUST0264,Aarav Gupta,Business Owner,55+
+CUST0265,Ananya Gupta,Working Professional,45-54
+CUST0266,Aditi Behera,Homemaker,35-44
+CUST0267,Aditya Rao,Homemaker,45-54
+CUST0268,Rohan Jena,Business Owner,45-54
+CUST0269,Diya Singh,Student,25-34
+CUST0270,Diya Sahu,Homemaker,35-44
+CUST0271,Kunal Sahu,Other,18-24
+CUST0272,Riya Das,Business Owner,35-44
+CUST0273,Diya Das,Homemaker,55+
+CUST0274,Aarav Behera,Other,45-54
+CUST0275,Kabir Sharma,Working Professional,55+
+CUST0276,Sahil Rao,Homemaker,45-54
+CUST0277,Ananya Reddy,Business Owner,55+
+CUST0278,Ishita Roy,Business Owner,45-54
+CUST0279,Nisha Jena,Student,18-24
+CUST0280,Maya Rao,Working Professional,25-34
+CUST0281,Arjun Mishra,Student,55+
+CUST0282,Kabir Das,Working Professional,18-24
+CUST0283,Riya Das,Working Professional,45-54
+CUST0284,Nisha Mohanty,Other,35-44
+CUST0285,Kabir Pradhan,Homemaker,45-54
+CUST0286,Rahul Jena,Other,25-34
+CUST0287,Meera Reddy,Other,55+
+CUST0288,Aman Roy,Working Professional,18-24
+CUST0289,Kavya Gupta,Homemaker,35-44
+CUST0290,Aditi Mohanty,Student,35-44
+CUST0291,Aman Mohanty,Other,55+
+CUST0292,Kunal Jena,Working Professional,45-54
+CUST0293,Neel Jena,Business Owner,35-44
+CUST0294,Neel Gupta,Other,45-54
+CUST0295,Riya Roy,Business Owner,25-34
+CUST0296,Nisha Reddy,Other,45-54
+CUST0297,Rahul Pradhan,Homemaker,18-24
+CUST0298,Diya Nayak,Homemaker,45-54
+CUST0299,Meera Behera,Working Professional,45-54
+CUST0300,Ananya Patnaik,Other,55+
+CUST0301,Diya Pradhan,Student,45-54
+CUST0302,Priya Mishra,Homemaker,18-24
+CUST0303,Aman Patnaik,Homemaker,25-34
+CUST0304,Rohan Jena,Business Owner,35-44
+CUST0305,Vivaan Nayak,Homemaker,18-24
+CUST0306,Diya Pradhan,Other,45-54
+CUST0307,Diya Behera,Homemaker,55+
+CUST0308,Ananya Rao,Student,25-34
+CUST0309,Maya Behera,Business Owner,25-34
+CUST0310,Aman Das,Homemaker,18-24
+CUST0311,Maya Nayak,Student,45-54
+CUST0312,Aditya Nayak,Business Owner,18-24
+CUST0313,Ananya Singh,Student,35-44
+CUST0314,Sahil Singh,Homemaker,25-34
+CUST0315,Rahul Mishra,Homemaker,55+
+CUST0316,Kunal Gupta,Working Professional,25-34
+CUST0317,Aditya Das,Other,45-54
+CUST0318,Vivaan Behera,Working Professional,45-54
+CUST0319,Tanvi Patnaik,Working Professional,45-54
+CUST0320,Maya Mohanty,Homemaker,35-44
+CUST0321,Kunal Sharma,Homemaker,35-44
+CUST0322,Kunal Mishra,Working Professional,18-24
+CUST0323,Riya Singh,Other,35-44
+CUST0324,Maya Sahu,Business Owner,45-54
+CUST0325,Arjun Reddy,Homemaker,45-54
+CUST0326,Priya Reddy,Homemaker,55+
+CUST0327,Sahil Rao,Business Owner,35-44
+CUST0328,Aarav Pradhan,Homemaker,35-44
+CUST0329,Aarav Rao,Student,55+
+CUST0330,Aman Jena,Business Owner,25-34
+CUST0331,Vivaan Gupta,Business Owner,25-34
+CUST0332,Maya Reddy,Other,35-44
+CUST0333,Kunal Gupta,Working Professional,18-24
+CUST0334,Maya Behera,Student,35-44
+CUST0335,Riya Sharma,Other,35-44
+CUST0336,Aman Patnaik,Student,35-44
+CUST0337,Diya Nayak,Homemaker,25-34
+CUST0338,Sneha Patnaik,Other,35-44
+CUST0339,Aditi Mishra,Business Owner,25-34
+CUST0340,Kavya Roy,Homemaker,35-44
+CUST0341,Aman Pradhan,Business Owner,18-24
+CUST0342,Riya Das,Working Professional,25-34
+CUST0343,Kunal Nayak,Homemaker,55+
+CUST0344,Sahil Das,Homemaker,18-24
+CUST0345,Kavya Mishra,Student,45-54
+CUST0346,Sahil Behera,Business Owner,55+
+CUST0347,Meera Pradhan,Business Owner,18-24
+CUST0348,Kunal Reddy,Homemaker,18-24
+CUST0349,Vivaan Roy,Other,35-44
+CUST0350,Vivaan Reddy,Student,45-54
